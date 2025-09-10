@@ -1,0 +1,4 @@
+dotenv
+prettytable
+python-dotenv
+requests
