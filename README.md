@@ -191,9 +191,12 @@ If you encounter any issues or have questions:
 
 ---
 
+DEMO : https://youtu.be/AecSXw9lYik?si=EjgBElFZyB7RiQUF
+
 **Built with ❤️ by the MetaMCP Team**
 
 [GitHub](https://github.com/Anusha806/MetaMCP) • [Report Bug](https://github.com/Anusha806/MetaMCP/issues) 
+
 
 
 
